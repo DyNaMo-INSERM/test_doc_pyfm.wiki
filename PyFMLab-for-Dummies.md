@@ -157,7 +157,7 @@ Below is a step-by-step explanation of the notebook's workflow and a detailed de
 - **height_channel**: The channel where height data is found.
 - **def_sens**: Deflection sensitivity in meters per Volt.
 - **k**: Spring constant in Newtons per meter
-- **contact_model**: Geometry of the indenter. Options are paraboloid, conical, or pyramidal.
+- **contact_model**: Geometry of the indenter. Options are paraboloid, conical, or pyramid.
 - **tip_param**: Tip radius in meters or tip angle in degrees.
 - **curve_seg**: Segment to perform the fit. Options are extend or retract.
 - **correct_tilt**: Boolean to determine if tilt correction should be performed.
@@ -197,7 +197,7 @@ Below is a step-by-step explanation of the notebook's workflow and a detailed de
 
 ## doTingFit routine  
 
-The doTingFit [doTingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/routines/TingFit.py) function performs a Ting fit on AFM force-distance curves (FDC). Below is a detailed, step-by-step explanation of this function:
+The doTingFit [doTingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/routines/TingFit.py) function performs a Ting fit on AFM force-distance curves (FDC). This explanation will also be useful for the tingwidget in [PyFMGUI](https://github.com/DyNaMo-INSERM/PyFMGUI_DyNaMo). Below is a detailed, step-by-step explanation of this function:
 
 1. **Get Data from Segments**:  
     - Extract data from the first extend segment and the last retract segment of the force-distance curve.  
