@@ -8,11 +8,11 @@
 
 ## Documentation for HertzFitExample.ipynb
 
-This is a Jupyter notebook demonstrates how to perform a Hertz fit using the pyfmrheo package. Below is a step-by-step explanation of the notebook's workflow and a detailed description of the parameters used in the param_hertz and the doHertzFit routine.
+This is a Jupyter notebook demonstrates how to perform a Hertz fit using the pyfmrheo package, which can be found at the following [link](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/examples/HertzFitExample.ipynb). Below is a step-by-step explanation of the notebook's workflow and a detailed description of the parameters used in the **param_hertz** and the doHertzFit routine.
 
 1. **Import Libraries:  
     
-    - Import necessary modules from pyfmreader, pyfmrheo.routines.HertzFit, and matplotlib.pyplot.  
+    - Import necessary modules from [PyFMreader](https://github.com/DyNaMo-INSERM/PyFMReader_DyNaMo) , [pyfmrheo.routines.TingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/models/hertz.py) and matplotlib.pyplot.  
 
 
 2. **Load File:  
@@ -44,12 +44,12 @@ This is a Jupyter notebook demonstrates how to perform a Hertz fit using the pyf
 
 ## **param_hertz** explanation
 
-The param_hertz dictionary contains all parameters needed for performing the Hertz fit. This explanation will also be useful for the hertzwidget in pyfmGUI. Below is a detailed explanation of each parameter:
+The param_hertz dictionary contains all parameters needed for performing the Hertz fit. This explanation will also be useful for the hertzwidget in [PyFMGUI](https://github.com/DyNaMo-INSERM/PyFMGUI_DyNaMo). Below is a detailed explanation of each parameter:
 
 - height_channel: The channel where the height data is located.
 - def_sens: Deflection sensitivity in meters per Volt (m/V).
 - k: Spring constant in Newtons per meter (N/m).
-- contact_model: Geometry of the indenter, which can be 'paraboloid', 'conical', or 'pyramidal'.
+- contact_model: Geometry of the indenter, which can be 'paraboloid', 'conical', or 'pyramid'.
 - tip_param: Tip radius in meters or tip angle in degrees.
 - curve_seg: Segment to perform the fit, either 'extend' or 'retract'.
 - correct_tilt: Boolean indicating whether to perform tilt correction.
@@ -80,7 +80,7 @@ This documentation should provide a clear understanding of each step in the note
 
 ## doHertzFit routine  
 
-**Purpose**: The doHertzFit function performs a Hertzian fit on force-distance curve (fdc) data based on the provided parameters.
+**Purpose**: The [doHertzFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/routines/HertzFit.py) function performs a Hertzian fit on force-distance curve (fdc) data based on the provided parameters.
 
 **Steps**:
 
@@ -119,10 +119,11 @@ This documentation should provide a clear understanding of each step in the note
 
 ## Documentation for ViscoelasticFitExample.ipynb  
 
-This notebook demonstrates the process of fitting viscoelastic models to force curve data. Below is a step-by-step explanation of the notebook's workflow and a detailed description of the parameters used in param_ting.
+This is a Jupyter notebook demonstrates how to measure the viscoelasticity from AFM measurements through the ting model using the pyfmrheo package. This notebook can be found at the following [link](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/examples/ViscoelasticFitExample.ipynb).
+Below is a step-by-step explanation of the notebook's workflow and a detailed description of the parameters used in **param_ting**.
 
 1. **Import Libraries**:  
-    - Import necessary libraries: pyfmreader, pyfmrheo.routines.TingFit, matplotlib.pyplot, and numpy.  
+    - Import necessary libraries: [PyFMreader](https://github.com/DyNaMo-INSERM/PyFMReader_DyNaMo) , [pyfmrheo.routines.TingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/models/ting.py), matplotlib.pyplot, and numpy.  
 
 2. **Load File:  
     **
@@ -196,7 +197,7 @@ This notebook demonstrates the process of fitting viscoelastic models to force c
 
 ## doTingFit routine  
 
-The doTingFit function performs a Ting fit on AFM force-distance curves (FDC). Below is a detailed, step-by-step explanation of the function:
+The doTingFit [doTingFit](https://github.com/DyNaMo-INSERM/PyFMRheo_DyNaMo/blob/main/src/pyfmrheo/routines/TingFit.py) function performs a Ting fit on AFM force-distance curves (FDC). Below is a detailed, step-by-step explanation of this function:
 
 1. **Get Data from Segments**:  
     - Extract data from the first extend segment and the last retract segment of the force-distance curve.  
